@@ -1,0 +1,6 @@
+pygame
+keyboard
+pyqt5
+selenium
+pandas
+colorama
